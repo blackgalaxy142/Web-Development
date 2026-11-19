@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+</head>
+<body>
+    <input id="inp1" type="number"><br>
+    <input id="inp2" type="number"><br>
+    <input id="inp3" type="number"><br>
+    <input id="inp4" type="number"><br><br>
+    
+    Total Marks:<p id="pid3"></p><br>
+    Percentage of total marks:<p id="pid2"></p><br>
+    Result if you passed or not:<p id="pid1"></p><br>
+    <button onclick="result()">Show Result</button>
+    <script>
+        function result(){
+            var english = Number(document.getElementById("inp1").value)
+            var math = Number(document.getElementById("inp2").value)
+            var science = Number(document.getElementById("inp3").value)
+            var history = Number(document.getElementById("inp4").value)
+            var totalmarks= english + math + science + history
+            var percent = (totalmarks / 400) * 100
+            document.getElementById("pid2").innerHTML= percent
+            document.getElementById("pid3").innerHTML= totalmarks
+
+            if(percent >= 70 ){
+                document.getElementById("pid1").innerHTML=`You passed`
+            }
+            else{
+                document.getElementById("pid1").innerHTML= `You did not pass`
+            }
+        }
+
+    </script>
+</body>
+</html>

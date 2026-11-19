@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check your Answer</title>
+</head>
+<body>
+    <input type="number" id="result">
+    <p>What is 7 * 6?</p>
+    <p id="pid1">Result:</p>
+
+    <button onclick="checkAnswer()">Check your Answer</button>
+
+    <script>
+        function checkAnswer(){
+            var answer = Number(document.getElementById("result").value)
+            if(answer == 42){
+                document.getElementById("pid1").innerHTML = `Correct`
+            }
+            else{
+                document.getElementById("pid1").innerHTML = `Incorrect`
+            }
+        }
+    </script>
+    
+</body>
+</html>

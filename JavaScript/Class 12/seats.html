@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seats Avalible</title>
+</head>
+<body>
+<input id="inp" type="number">
+<p id="pid1">Result:</p>
+<button onclick="seatsAvalible()">Check if Seats are Avalible</button>
+    <script>
+        function seatsAvalible(){
+            var seats = Number(document.getElementById("inp").value)
+            if( seats < 20){
+                document.getElementById("pid1").innerHTML= `Seats Avalible`
+            }
+            else{
+                document.getElementById("pid1").innerHTML= `Not Avalible`
+            }
+        }
+    </script>
+</body>
+</html>
