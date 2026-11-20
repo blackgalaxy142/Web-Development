@@ -4,17 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grade Calculator</title>
+    <style>
+        .card1{
+            background: linear-gradient(to right, #acd3ff, #799dff);
+            height: 350px;
+            width: 200px;
+            object-fit: cover;
+            border: 1.4px  rgb(103, 103, 225);
+            color: rgb(0, 0, 0);
+            padding: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+        
+            }
+            .card2{
+            background: linear-gradient(to right, #acd3ff, #799dff);
+            height: 300px;
+            width: 300px;
+            object-fit: cover;
+            color: rgb(0, 0, 0);
+            padding: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            
+    
+            }
+            .button1{
+                color: rgb(255, 255, 255);
+                background-color: #3f3dc0;
+                padding: 8px;
+                border-radius: 5px;
+                border-color: #3f3dc0;
+            }
+            .maindiv{
+                display:flex;
+                gap: 20px;
+                justify-content: center;
+                text-align: center;
+                align-items: center;
+            }
+    </style>
 </head>
 <body>
-    <input id="inp1" type="number"><br>
-    <input id="inp2" type="number"><br>
-    <input id="inp3" type="number"><br>
-    <input id="inp4" type="number"><br><br>
+    <div class="maindiv">
+    <div class="card1">
     
+    <p>English</p>
+    <input id="inp1" type="number">
+    <p>Math</p>
+    <input id="inp2" type="number">
+    <p>Science</p>
+    <input id="inp3" type="number">
+    <p>History</p>
+    <input id="inp4" type="number">
+    </div><br>
+    
+    <div class="card2">
+        <h2>Result:</h2>
     Total Marks:<p id="pid3"></p><br>
     Percentage of total marks:<p id="pid2"></p><br>
     Result if you passed or not:<p id="pid1"></p><br>
-    <button onclick="result()">Show Result</button>
+    <button class="button1" onclick="result()">Show Result</button>
+    </div>
+    </div>
     <script>
         function result(){
             var english = Number(document.getElementById("inp1").value)
