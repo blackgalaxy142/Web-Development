@@ -75,15 +75,25 @@
             var history = Number(document.getElementById("inp4").value)
             var totalmarks= english + math + science + history
             var percent = (totalmarks / 400) * 100
-            document.getElementById("pid2").innerHTML= percent
+            document.getElementById("pid2").innerHTML= percent + "%"
             document.getElementById("pid3").innerHTML= totalmarks
 
-            if(percent >= 70 ){
-                document.getElementById("pid1").innerHTML=`You passed`
+            if(percent >= 90 && percent <= 100){
+                document.getElementById("pid1").innerHTML=`Grade A`
+            }
+            else if(percent >=80 && percent < 90){
+                document.getElementById("pid1").innerHTML=`Grade B`
+            }
+            else if(percent >=70 && percent <= 80){
+                document.getElementById("pid1").innerHTML=`Grade C`
+            }
+            else if(percent >=60 && percent <= 70){
+                document.getElementById("pid1").innerHTML=`Grade D`
             }
             else{
-                document.getElementById("pid1").innerHTML= `You did not pass`
+                document.getElementById("pid1").innerHTML=`You did not pass`
             }
+            
         }
 
     </script>
