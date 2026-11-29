@@ -50,9 +50,9 @@
     <div class="card1">
     
     <p>Height (inches) :</p>
-    <input id="inp1" type="number" , , placeholder="">
+    <input id="inp1" type="number"  placeholder="enter your height in inches">
     <p>Weight (pounds) :</p>
-    <input id="inp2" type="number">
+    <input id="inp2" type="number" placeholder="enter your weight in pounds">
     </div><br>
     
     <div class="card2">
@@ -66,10 +66,25 @@
     </div>
 
     <script>
+        function result(){
         var height = Number(document.getElementById("inp1").value)
         var weight = Number(document.getElementById("inp2").value)
-        var BMI = (weight/height^2) * 703
+        var BMI = (weight/height **2) * 703
         document.getElementById("pid1").innerHTML= BMI
+
+        if(BMI < 18.5){
+            document.getElementById("pid2").innerHTML = `Underweight`
+        }
+        else if(BMI <= 24.9 && BMI >=18.5){
+            document.getElementById("pid2").innerHTML = `Healthy`
+        }
+        else if(BMI <= 29 && BMI <=25 ){
+            document.getElementById("pid2").innerHTML = `Overweight`
+        }
+        else{
+            document.getElementById("pid2").innerHTML = `Obesity`
+        }
+        }
 
     </script>
 </body>
