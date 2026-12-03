@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table Generator</title>
+</head>
+<body>
+    <h1>Generate your Multiplication Table</h1>
+    <input id="inp" type="number"><br><br>
+    <button onclick = "generator()">Generator</button><br>
+    <p id="pid1">Your table will be displayed here:</p>
+    <script>
+        function generator(){
+            var result = ""
+            var number = Number(document.getElementById("inp").value)
+            for(var x =1; x <= 10; x= x+1){
+              result = result + `${number} * ${x} = ${number * x} <br>`
+                
+            }
+            document.getElementById('pid1').innerHTML = result
+        }
+    </script>
+</body>
+</html>
