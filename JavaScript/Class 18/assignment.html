@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Square Root Number</title>
+</head>
+<body>
+    <h2>Square Root of a Number</h2>
+    <input type="number" id="inp1"><br><br>
+    <input type="number" id="inp2"><br><br>
+    <button onclick="generate()">Generate</button>
+    <p id="pid1">Result:</p>
+
+    <script>
+function generate(){
+var start= Number(document.getElementById("inp1").value)
+var end = Number (document.getElementById("inp2").value)
+var result= ""
+for( x = start; x <= end; x = x + 1){
+    result += `The square root of ${x} is ${x ** 0.5}<br>`
+}
+document.getElementById("pid1").innerHTML = result
+}
+
+    </script>
+</body>
+</html>
