@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check if the numbers are Even or Odd:</title>
+</head>
+<body>
+    <h2>Check if the numbers are Even or Odd:</h2>
+    <input id="inp1" type="number"><br>
+    <input id="inp2" type="number"><br><br>
+    <button onclick="check()">Check:</button>
+    <p id="pid1">Result:</p>
+    <script>
+function check(){
+var start = Number(document.getElementById("inp1").value)
+var end = Number(document.getElementById("inp2").value)
+var result = ""
+for (var x = start; x <= end; x = x + 1){
+    var rem = start % 2 
+    if(rem == 0){
+        document.getElementById("pid1").innerHTML= `Even Number`
+    } else{
+        document.getElementById("pid1").innerHTML= `Odd Number`
+    }
+
+}
+document.getElementById("pid1").innerHTML = result
+}
+
+    </script>
+</body>
+</html>

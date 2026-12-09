@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is the number Odd or Even?</title>
+</head>
+<body>
+    <h2>Is the number Odd or Even?</h2>
+    <input type="number" id="inp1"><br><br>
+    <button onclick="check()">Check</button>
+    <p id="pid1">Result:</p>
+    <script>
+function check(){
+var number = Number(document.getElementById("inp1").value)
+var rem = number % 2
+
+if( rem == 0){
+    document.getElementById("pid1").innerHTML = `Even Number`
+}else{
+    document.getElementById("pid1").innerHTML = `Odd Number`
+}
+}
+
+    </script>
+</body>
+</html>
