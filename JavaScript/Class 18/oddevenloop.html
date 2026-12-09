@@ -17,11 +17,12 @@ var start = Number(document.getElementById("inp1").value)
 var end = Number(document.getElementById("inp2").value)
 var result = ""
 for (var x = start; x <= end; x = x + 1){
-    var rem = start % 2 
+    var rem = x % 2 
+
     if(rem == 0){
-        document.getElementById("pid1").innerHTML= `Even Number`
+        result += ` ${x} is an Even Number`
     } else{
-        document.getElementById("pid1").innerHTML= `Odd Number`
+          result += ` ${x} is an Odd Number`
     }
 
 }
