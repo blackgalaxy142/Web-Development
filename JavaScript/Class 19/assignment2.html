@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check if your numbers fits multiple conditions</title>
+</head>
+<body>
+<h2>Check if your numbers fits multiple conditions</h2>
+<input id="inp1" type="number"><br><br>
+<input id="inp2" type="number"><br><br>
+<button onclick="generate()"> Check </button><br>
+<p id="pid1">Result:</p>
+    <script>
+function generate (){
+
+var start = Number(document.getElementById("inp1").value)
+var end = Number(document.getElementById("inp2").value)
+var result = ""
+
+    for (var x=start; x <= end; x = x + 1){
+        var remby2= x % 2
+        var remby3= x % 3
+        var remby10= x % 10
+        var remby5= x % 5
+
+        if((remby2 ==0 || remby3 ==0) && (remby10 == 0 && remby5 == 0)){
+            result += `${x}<br>`
+        }
+
+    }
+    document.getElementById("pid1").innerHTML = result
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check if your numbers are divisible by 3 and 5</title>
+</head>
+<body>
+    <h2>Check if your numbers are divisible by 3 and 5</h2>
+    <input type="number" id="inp1"><br><br>
+    <input type="number" id="inp2"><br><br>
+    <button onclick="generate()">Check</button>
+    <p id="pid1"> Result: </p>
+    <script>
+        function generate (){
+var start= Number(document.getElementById("inp1").value)
+var end= Number(document.getElementById("inp2").value)
+var result=""
+            for(var x=start; x <= end; x = x + 1){
+                var rem1= x % 3
+                var rem2= x % 5
+                if(rem1 == 0 && rem2 == 0){
+                    result += `${x} is divisible by 3 and 5 <br>`
+                } 
+            }
+            document.getElementById("pid1").innerHTML = result
+        }
+
+    </script>
+</body>
+</html>
