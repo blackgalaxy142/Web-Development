@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorial of a Number</title>
+</head>
+
+<body>
+    <input id="inp" type="number"><br><br>
+    <button type="submit" onclick="factorial()">factorial of n</button><br><br>
+    <p id="pid1">Result:</p>
+    <script>
+        function factorial() {
+            var num = Number(document.getElementById("inp").value)
+            var product = 1
+            for (var x = 1; x <= num; x = x + 1) {
+                product = product * x
+
+            }
+
+            document.getElementById("pid1").innerHTML = `factorial of ${num} is ${product}`
+        }
+
+    </script>
+
+</body>
+
+</html>

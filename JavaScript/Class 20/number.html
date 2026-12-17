@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number</title>
+</head>
+<body>
+    <input id="inp" type="number"><br><br>
+    <button type="submit" onclick="findSum()">sum of all numbers from 1 to n</button><br><br>
+    <p id="pid1">Result:</p>
+<script>
+    function findSum(){
+var num = Number(document.getElementById("inp").value)
+var sum = 0
+for(var x=1; x <= num; x= x +1){
+sum = sum + x
+
+}
+
+document.getElementById("pid1").innerHTML= `sum from 1 to ${num} is ${sum}`
+    }
+
+</script>
+
+</body>
+</html>
