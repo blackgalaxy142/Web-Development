@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double each number</title>
+</head>
+
+<body>
+    <h2>Double each number</h2>
+    <input id="inp1" type="number"><br>
+    <input id="inp2" type="number"><br><br>
+    <button onclick="generate()">Generate</button><br>
+    <p id="pid1">Result:</p>
+
+    <script>
+        function generate() {
+            var start = Number(document.getElementById("inp1").value)
+            var end = Number(document.getElementById("inp2").value)
+            var result = ""
+
+            var x = start
+            while (x <= end) {
+                result += `${x} doubled is ${x * 2}<br>`
+                x = x + 1
+            }
+            document.getElementById("pid1").innerHTML = result
+        }
+    </script>
+</body>
+
+</html>
