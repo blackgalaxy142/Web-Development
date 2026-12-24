@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiples of 3 Checker</title>
+</head>
+
+<body>
+    <h2>Multiples of 3 Checker</h2>
+    <input id="inp1" type="number"><br>
+    <input id="inp2" type="number"><br><br>
+    <button onclick="check()">Check</button><br>
+    <p id="pid1">Result:</p>
+    <script>
+        function check() {
+            var start = Number(document.getElementById("inp1").value)
+            var end = Number(document.getElementById("inp2").value)
+            var result = ""
+            var y = start
+
+            while (y <= end) {
+                var rem = y % 3
+
+                if (rem == 0) {
+                    result += `${y} is a multiple of 3<br>`
+                } else {
+                    result += `${y} is not a multiple of 3<br>`
+                }
+                y = y + 1
+
+            }
+            document.getElementById("pid1").innerHTML = result
+        }
+    </script>
+</body>
+
+</html>
